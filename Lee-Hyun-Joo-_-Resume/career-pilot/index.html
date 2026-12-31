@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'"><title>CareerPilot AI · 반도체 기업 취업 준비</title><style>
+:root{--ink:#122f2b;--dark:#103c35;--sub:#4b6963;--green:#086c55;--line:#d9e5df;--mint:#e0f4e9;--paper:#f5f8f5;--light:#99edc6}
+*{box-sizing:border-box}body{font:16px/1.55 "Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",sans-serif;color:var(--ink);margin:0;letter-spacing:-.032em;background:var(--paper);word-break:keep-all;overflow-wrap:anywhere}
+button,input,select,textarea{font:inherit;color:inherit;letter-spacing:inherit;max-width:100%}button{border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-weight:600;border-radius:9px;padding:10px 17px;background:none;color:var(--green);white-space:nowrap;font-size:15px}button:hover,.focus{background:#dcefe5}button:active{transform:scale(.98)}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #eca356;outline-offset:2px}
+h1,h2,h3,p{margin:0}h1{font-size:34px;line-height:1.35;letter-spacing:-.05em}h2{font-size:22px;letter-spacing:-.038em}h3{font-size:18px;line-height:1.45}small,p{color:var(--sub)}small{font-size:14px}
+aside{position:fixed;inset:0 auto 0 0;width:224px;background:#123932;color:white;padding:30px 18px;display:flex;flex-direction:column;overflow:auto}.brand{display:flex;align-items:center;gap:7px;font:bold 21px Arial;padding-left:6px;letter-spacing:-.7px}.brand em{color:var(--light);font:700 12px Arial;align-self:flex-start;margin-top:6px}
+nav{display:grid;gap:6px;margin-top:18px}nav button{color:#deeee9;justify-content:flex-start;text-align:left;gap:13px;font-size:16px;font-weight:500;padding:13px 14px}nav button:hover{background:#295449}nav .on,nav .on:hover,.go{color:var(--dark);background:var(--light);font-weight:700}.go:hover{background:#d2ffe8}nav small{display:flex;align-items:center;gap:12px;font-size:13px;color:#afd0c7;margin:23px 12px 6px}nav small:after{content:'';height:1px;flex:1;background:#42685e}nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}.end{margin-top:auto;padding:20px 10px 0;color:#b6d9ce;font-size:13px}.end b{font-size:15px;color:white}.end hr{border:0;border-top:1px solid #38645a;margin:14px 0}.end button{color:#b6d9ce;padding:7px 0;font-size:13px}.end button:hover{background:none;text-decoration:underline}
+.shell{margin-left:224px}header,.row{display:flex;align-items:center;gap:14px}.row{flex-wrap:wrap}.spread,header{justify-content:space-between}header{background:white;height:72px;padding:0 4%;border-bottom:1px solid var(--line)}header button,.secondary{border:1px solid #c1d6cd;background:white}header b{font-size:17px}header small{margin-right:15px}main{width:92%;max-width:1180px;margin:30px auto 48px}.primary,.selected{background:var(--green);color:white}.primary:hover,.selected:hover{background:#075642}.soft,.tag{background:var(--mint);color:#09634c}.tag{font-weight:700;font-size:14px;padding:5px 11px;border-radius:7px;display:inline-block}.warn{background:#fff1d9;color:#8d4c10}.k{font:bold 12px/1.4 Arial;letter-spacing:.15em;color:var(--green);margin-bottom:9px}.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#0c473f,#15584b);padding:29px 36px;border-radius:18px;color:white}.hero .k{color:var(--light)}.hero p{color:#d5eee6;margin-top:10px}.wafer{position:absolute;right:4%;width:254px;top:50%;transform:translateY(-50%)}.tabs{display:flex;flex-wrap:wrap;gap:12px;margin:21px 0 16px}.tabs button{border:1px solid var(--line);font-size:16px;gap:13px}.tabs button:not(.selected){background:#fff}.tabs button:not(.selected):hover{background:#e6f5ed}.tabs b{opacity:.8}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.box{border-radius:15px;background:white;border:1px solid var(--line);padding:23px 26px;min-width:0}.card{position:relative;padding:18px 22px}.card h3{margin-bottom:8px}.card p{font-size:15px}.card .k{font-size:11px;margin:0 0 7px}.hint{margin:8px 0 15px}.more{display:block;margin:12px auto}.heading{margin-bottom:22px}.heading p{margin-top:8px}.filters{display:flex;align-items:end;gap:20px;margin-bottom:18px}.filters label{flex:1;color:var(--sub);font-size:14px;font-weight:bold}.filters button{height:47px}select,input,textarea{border-radius:8px;border:1px solid #bccec5;background:white;display:block;width:100%;padding:10px 12px;color:var(--ink);font-size:16px}select{margin-top:6px;height:47px}#status{margin:15px 0}.posting{display:grid;grid-template-columns:170px 1fr auto;align-items:center;gap:15px;margin:10px 0;padding:19px 22px}.posting h3{margin-bottom:4px}.posting p{font-size:15px}.posting b{color:var(--green);font:bold 17px Arial}.posting small{display:block;margin-top:6px}.match{border-color:#85c6a4}.titleline{margin-bottom:19px}.titleline .k{margin-bottom:5px}.cols{display:grid;grid-template-columns:1.2fr 1fr;gap:19px}#draft{margin:14px 0 12px;line-height:1.66;resize:vertical;height:355px;background:#fcfdfb;padding:18px 20px;min-height:140px}.gap{margin-top:15px}.panel h3{margin:18px 0 7px}.panel p{font-size:15px}.panel .alert{border-radius:10px;padding:13px 16px;background:#fff4e3;color:#804913;font-size:15px;margin:16px 0}.alert p{color:inherit;margin-top:3px}.mark{color:var(--green)}.rule{border-top:1px solid var(--line);margin-top:17px;padding-top:17px}.metrics{display:flex;align-items:center;justify-content:space-between;margin-top:18px}.metrics b{font-size:23px;color:var(--green)}
+.daygrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:14px 0}.daygrid>*{text-align:center}.daygrid div{display:grid;align-content:center;justify-content:center;background:#f5f8f6;border-radius:8px;min-height:54px}.daygrid .dueday{background:var(--mint);color:var(--green)}.daygrid .dueday.focused{background:var(--green);color:white}.daygrid button{flex-direction:column;font-weight:700;line-height:1.2;padding:0;width:100%;color:inherit}.daygrid button:hover{background:#ffffff19}.daygrid span{font-size:12px}.daygrid i{height:20px}.todo{display:grid;margin:13px 0}.todo label{cursor:pointer;display:flex;gap:12px;align-items:center;min-height:45px;border-bottom:1px solid #e6eee9}.todo label:has(:checked){color:#347e65}.todo input{width:19px;height:19px;accent-color:var(--green);flex:none}progress{accent-color:var(--green);width:100%;height:15px}#memo{height:72px;resize:vertical}dialog{width:590px;max-width:92%;border:0;padding:28px;border-radius:15px;color:var(--ink)}dialog::backdrop{background:#0a281f70}dialog label{display:block;margin:12px 0 0}dialog input,dialog textarea{margin-top:4px}dialog textarea{height:80px}dialog p{margin:10px 0}.note{margin-top:16px;font-size:14px}.dot{display:inline-block;width:7px;height:7px;border-radius:100%;background:#13956d;margin-right:7px}.muted{color:var(--sub)}details{font-size:14px}summary{cursor:pointer;font-weight:700}
+@media(max-width:1150px){.wafer{width:180px;right:0}.hero h1{font-size:28px}.hero p{max-width:75%}.box{padding:17px}.tabs{gap:5px}.tabs button{font-size:14px;gap:8px;padding:10px}.filters{gap:10px}.posting{grid-template-columns:130px 1fr auto}.cols{grid-template-columns:1fr}.daygrid div{min-height:48px}header small{display:none}}
+@media(max-width:900px){aside{position:static;width:100%;padding:14px 4%}.shell{margin:0}nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:10px}nav button{padding:8px 11px;font-size:14px}nav svg,nav small,.end hr,.end>b,.end br,.end>span{display:none}.end{padding:0;position:absolute;right:4%;top:18px}.grid{grid-template-columns:1fr}header{height:58px}main{margin-top:18px}button{font-size:14px;padding:8px 10px}.posting,.filters{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}.posting{gap:12px}.posting>div:nth-child(2){width:100%;order:3}.filters label{min-width:150px}.wafer{display:none}.hero{padding:20px}.hero p{max-width:100%}h1{font-size:25px}.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{font-size:13px;white-space:normal}.daygrid{gap:2px}.daygrid span{font-size:10px}.daygrid div{min-height:42px}}
+dialog textarea[name=body]{height:144px}.tabbar{display:flex;gap:5px;padding:4px;background:var(--paper);border-radius:11px}.tabbar button{flex:1;font-size:17px;padding:8px}.screen{padding:17px 20px}.screen #draft{margin:10px 0;height:308px;padding:11px 14px;line-height:1.56}.screen .note{margin-top:9px}.qbar{margin:10px 0;gap:7px}.qbar button{font-size:14px;padding:5px 12px}.qbar small{margin-left:auto}.screen h3{font-size:17px;line-height:1.45}.screen #essay{margin:9px 0 12px;min-height:195px;height:208px;resize:vertical;font-size:17px;line-height:1.67;padding:13px 15px;background:#fcfdfb}.screen .row.spread{gap:6px}.screen .row.spread button{padding:10px 13px}.panel .alert{margin-bottom:10px}.panel h3{margin-top:14px}.panel .rule{margin-top:9px;padding-top:10px}.matchline{padding:12px 14px;border-radius:9px;background:#ecf7f0;margin-top:14px}.matchline b{color:var(--green)}.matchline p{margin-top:5px}.panel h3+div{margin-top:8px}.titleline h1{font-size:30px}.titleline{margin-bottom:14px}.dueday button{border-radius:5px}.coldata{display:flex;flex-wrap:wrap;gap:6px}.nav-link{font-weight:600}
+@media(min-width:1151px){.titleline+.cols{grid-template-columns:1.21fr 1fr}.titleline+.cols>.panel{padding:19px 22px}.shell:has(#essayTab) main{margin-top:19px}.screen #essay{height:214px}}
+@media(max-width:600px){.screen{padding:12px}.screen #essay,.screen #draft{height:365px}.qbar small{margin-left:0}.screen .row.spread button{font-size:13px;padding:9px 10px}}
+#quick{margin-right:8px;background:#e3f6ed;border-color:#b2dac7}.guide h3{margin:16px 0 3px;color:#086c55}.guide p{font-size:15px;margin:5px 0 12px}.guide a{color:#086c55;font-weight:bold}.guide a:focus{outline:3px solid #eca356}.guide .meta{font-size:14px;color:#45625c}.guide .row{margin-top:12px}dialog{max-height:91dvh}#help{white-space:normal}
+@media(max-width:760px){header b{font-size:14px}header button{font-size:13px;padding:8px}#quick{margin-right:4px}header{gap:4px}.end button#help{font-size:11px}dialog{padding:18px}.end{top:16px}.brand{font-size:17px;gap:4px}.brand svg{width:26px}.brand em{font-size:10px}.hero .k{font-size:10px}}
+@media(max-width:430px){header b{display:none}header{justify-content:flex-end}.end{max-width:44%;top:10px}.brand{padding-left:0}}
+</style></head><body><aside><div class="brand"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="17" stroke="#69e3b0" stroke-width="1.5"/><path d="M9 31L16 16L31 9L24 24Z" fill="#85efbb"/><path d="M9 31L16 16L24 24Z" fill="#399878"/><circle cx="20" cy="20" r="2.6" fill="#073832"/></svg>CareerPilot <em>AI</em></div><nav></nav><div class="end"><b>HY-GRAD</b><br><span>AI for Career · CareerBridge</span><hr><button id="help">분석 방법 및 데이터 관리</button></div></aside>
+<div class="shell"><header><b id="crumb"></b><div><small id="local"></small><button id="quick">빠른 시작</button><button id="own">내 자료로 시작</button></div></header><main></main></div><dialog id="modal"></dialog><script>'use strict';
+const site='';
+const types=['프로젝트','기술 학습 자료','연구 참고문헌','수료증·활동 증빙'];
+const meanings=['수행한 일과 판단 근거를 확인하세요.','면접 전에 공정 원리와 측정 방법을 확인하세요.','관련 개념의 출처입니다. 저자의 연구 결과는 내 실적과 구분합니다.','수료한 과정과 활동 범위만 증명합니다.'];
+const jobs=[
+ {title:'Etch Process Engineer',source:'Lam Research',date:'2026-12-12',location:'용인 · KTC R&D Center',summary:'식각 공정 개발·개선, 데이터 분석, 고객 데모 평가'},
+ {title:'Deposition Laboratory Service Engineer',source:'Lam Research',date:'2026-12-03',location:'용인 · KTC R&D Center',summary:'증착 공정 개발·개선, 고객 데모 평가, 문제 진단'},
+ {title:'DLT Technical Product Support Engineer',source:'Applied Materials',date:'2026-12-24',location:'천안 · TPS',summary:'문제 진단, 고객 기술 이슈 대응, 장비 교정'}];
+const baseDocs=[
+[0,'Etching · 유리 관통 식각','SEM으로 홀을 막은 입자를 확인한 뒤 척 온도와 질소 분사 조건을 조절했습니다. 양면 식각으로 두께 500 μm의 유리를 관통했습니다.','etch trouble','projects/etching.html#tgv-etch-result','홀을 막은 입자를 어떻게 확인했고, 각 조건을 바꾼 이유는 무엇인가요?'],
+[0,'Dry Cleaning · 분해 성능 회복','장비의 NF₃ 분해 성능 저하를 재현했습니다. RF 전력 전달과 코어 온도, 코팅 상태를 비교해 원인을 내부 코팅으로 좁히고 개선 후 성능 회복을 확인했습니다.','trouble customer clean','projects/dry-cleaning.html#source-performance','다른 원인 후보와 내부 코팅의 영향을 어떤 순서로 구분했나요?'],
+[0,'Deposition · Si 성장 제어','수소 희석비와 압력을 조절한 뒤 CNT 표면에 약 2–3 nm 크기의 Si 결절이 분산된 모습을 TEM으로 확인했습니다.','depo analysis','projects/deposition.html#growth-result','TEM으로 직접 확인한 사실과 성장 원리에 대한 해석을 구분해 설명해 주세요.'],
+[0,'Deposition · OES 신호 분석','Si·Ar 발광을 6개 조건에서 비교했습니다. 점화 직후 피크 이후에도 Si 발광이 증가한 두 조건을 선별해 후속 평가의 우선순위를 정했습니다.','depo analysis','projects/deposition.html#particle-diagnostics','두 조건을 고른 기준은 무엇이며, 발광 신호만으로 확인할 수 없는 부분은 무엇인가요?'],
+[0,'서브프로젝트 · 진공 배관 개선','FTIR·QMS 샘플링 배관의 유동 저항을 줄여 두 계측 신호의 일관성과 반복 평가 재현성을 높였습니다.','trouble analysis','projects/dry-cleaning.html#vacuum-conductance','배관을 변경한 뒤 어떤 방법으로 신호의 일관성을 확인했나요?'],
+[1,'Dry Etch 형상 해석과 공정 편차 진단','77장 중 50장. 챔버 Seasoning과 온도가 선폭(CD)에 미치는 영향을 나눠 살펴볼 비교 실험을 설계했습니다.','etch trouble analysis','#study'],
+[1,'메모리 반도체 구조와 제조 공정','136장 중 52장. 3D NAND 채널 홀의 보잉·테이퍼가 후속 증착의 피복성에 미치는 영향을 정리했습니다.','depo etch memory','#study'],
+[2,'식각 챔버의 벽 상태와 공정 제어','Seasoning of plasma etching reactors … · 장비 벽면 상태와 공정 간 편차를 함께 검토할 때 참고하는 문헌입니다.','etch trouble','boards/papers.html'],
+[2,'입자 성장과 진단 기법','F. M. J. H. van de Wetering (2016), Formation and dynamics of nanoparticles in plasmas. 입자 포집과 전자 밀도 진단 방법을 찾아볼 수 있습니다.','depo analysis','boards/papers.html#van-de-wetering-2016'],
+[2,'RF 바이어스와 플라즈마 균일도','Effects of RF bias power on electron energy distribution function and plasma uniformity in inductively coupled argon plasma · 균일도와 RF 조건을 설명할 때 참고합니다.','analysis clean','boards/papers.html'],
+[3,'반도체 제조 공정 개발 Part 1·2','한국기술교육대학교 온라인평생교육원 · 각 10시간. 반도체 제조 공정 개발 교육을 이수한 기록입니다.','etch clean','boards/certificates.html'],
+[3,'나노탄소소재 제조실습','한국탄소산업진흥원 · 12시간. CVD 장비 운전과 CNT 합성, 가스 분석 실습을 수료했습니다.','depo','boards/certificates.html#cnt-cvd'],
+[3,'AI 시대의 반도체 메모리 기술과 미래','한양대 IDEC 캠퍼스 · 3시간. 메모리 기술 교육 수료 후 작성한 학습 노트도 별도로 확인할 수 있습니다.','memory','boards/idec-memory.html'],
+[3,'반도체 산업 빅데이터 분석 입문','반도체 산업 데이터 분석 교육 이수 기록입니다. ','analysis','boards/certificates.html'],
+[3,'파이썬을 활용한 빅데이터 분석','파이썬을 활용한 빅데이터 분석 교육 이수 기록입니다.','analysis python','boards/certificates.html']
+].map(([type,title,body,labels,path,q],i)=>({type,title,body,labels:labels.split(' '),id:'p'+i,q}));
+
+'use strict';
+// Local supervised classifier. Each pipe-separated phrase is one labelled training example.
+const examples={
+ etch:'식각|건식 식각 공정 개발|etch process|dry etch|etching|식각률 균일도 재현성|식각 공정 개선|플라즈마 식각',
+ depo:'증착|박막 공정 개발|deposition|CVD|PECVD 공정|Si 성장 제어|박막 증착|화학기상증착',
+ clean:'세정|dry cleaning|cleaning|클리닝|세정 공정|플라즈마 세정|가스 분해|RPS',
+ analysis:'데이터 분석|data analysis|공정 데이터|측정값 분석|계측 신호|재현성 검증|통계 분석|데이터 처리|데이터 해석|데이터 비교|계측 분석',
+ trouble:'문제 진단|원인 분석|결함 진단|불량 분석|troubleshooting|trouble shooting|root cause|장비 개선|고장 진단|이상 원인 규명',
+ demo:'고객 데모 평가|customer demonstration|고객 데모|demo|데모 시연|데모 평가|고객 시연',
+ customer:'고객 기술 이슈 대응|고객 대응|기술 지원|technical support|고객 불량 대응|고객 기술 지원',
+ calibration:'장비 교정|calibration|계측기 교정|교정 경험|센서 교정',
+ memory:'메모리|DRAM|HBM|NAND|memory|메모리 반도체',
+ python:'python|파이썬|판다스|pandas|python 프로그래밍',
+ writing:'보고서 작성|보고서 기획|정책 제안|정책 보고서|리포트 작성|보고서 집필|report writing',
+ code:'소프트웨어 개발|웹 개발|프론트엔드|백엔드|프로그램 개발|API 개발|코드 작성|프로그래밍',
+ design:'디자인|사용자 경험 설계|UX 리서치|UI 디자인|브랜드 디자인|시각 디자인|UX 디자인'
+};
+const names={etch:'식각 공정',depo:'증착 공정',clean:'세정 공정',analysis:'데이터 분석',trouble:'문제 진단',demo:'고객 데모 평가',customer:'고객 기술 대응',calibration:'장비 교정',memory:'메모리 기술',python:'Python 활용',writing:'보고서 작성',code:'소프트웨어 개발',design:'디자인'};
+function words(s){return (String(s).normalize('NFKC').toLowerCase().match(/[a-z0-9+#]+|[가-힣]+/g)||[]).filter(w=>w.length>1)}
+function feats(s){return words(s).flatMap(w=>[w,...(w.length>2&&/[가-힣]/.test(w)?Array.from({length:w.length-1},(_,i)=>w.slice(i,i+2)):[])])}
+function count(a){let c=new Map();for(let v of a)c.set(v,(c.get(v)||0)+1);return c}
+const corpus=Object.entries(examples).map(([key,value])=>{let samples=value.split('|'),a=samples.flatMap(feats);return {key,f:count(a),n:a.length,samples}});
+const vocab=new Set(corpus.flatMap(c=>[...c.f.keys()]));
+const generic=new Set(['공정','분석','기술','개발','경험','개선','장비','평가','설계','지원','반도체','측정','engineer','process','반도','도체','관련','업무','관리','작성','이상','검증','대응','활용','연구','이해','수행','보고','제품','채용','이력','필수','우대','엔지니어','진행','요건','직접 수행','평가를','실험','적용']);
+function classify(s){
+ let xs=feats(s).filter(w=>vocab.has(w)),evidence=new Set(xs.filter(w=>!generic.has(w)));
+ if(!evidence.size)return [];
+ let rows=corpus.map(c=>({...c,score:xs.reduce((a,w)=>a+Math.log(((c.f.get(w)||0)+0.3)/(c.n+0.3*vocab.size)),0)})).sort((a,b)=>b.score-a.score);
+ let best=rows[0],support=[...evidence].filter(t=>best.f.has(t));
+ if(!support.length||best.score-rows[1].score<0.5)return [];
+ return [best.key]
+}
+function requirements(job){
+ let q=job.summary.split(/[,，;；\n•|。]+/).map(s=>s.trim()).filter(Boolean);
+ if(!q.length)q=[job.title];
+ let res=[];
+ const add=(key,text)=>{if(!res.some(x=>key?x.key===key:x.text===text))res.push({key,text,title:key?names[key]:text.slice(0,60)})};
+ for(const a of q){
+   const key=classify(a)[0];add(key,a);
+   if(q.length===1||a.length>15)for(let c of corpus)if(c.samples.some(x=>x.length>2&&a.toLowerCase().includes(x.toLowerCase())))add(c.key,a)
+ }
+ if(job.url){let v=classify(job.title)[0];if(v&&!res.some(x=>x.key===v))res.unshift({key:v,text:job.title,title:names[v]})}
+ return res.slice(0,10)
+}
+function makeIndex(docs){
+ const tf=docs.map(d=>count(feats(d.title+' '+d.body))),df=count(tf.flatMap(m=>[...m.keys()]));
+ function vec(m){let v=new Map(),norm=0;for(const [k,f] of m){let val=(1+Math.log(f))*(1+Math.log((tf.length+1)/((df.get(k)||0)+1)));v.set(k,val);norm+=val*val}return [v,Math.sqrt(norm)||1]}
+ let vs=tf.map(vec);
+ return text=>{let [q,n]=vec(count(feats(text)));return vs.map(([v,r])=>{let dot=0;for(let [k,x] of q)dot+=x*(v.get(k)||0);return dot/n/r})}
+}
+function infer(d){let a=d.title+' '+d.body,l=[d.title,...a.split(/[,;·.\n]/)].flatMap(classify);if(/식각|etch/i.test(a))l.push('etch');if(/(식각률|측정값|데이터|지점|신호).{0,18}(비교|분석|편차)|편차.{0,10}기록/.test(a))l.push('analysis');if(/원인.{0,12}(찾|규명|확인|분석)/.test(a))l.push('trouble');return [...new Set(l)]}
+function analyze(job,docs,excluded=[]){
+ let req=requirements(job),pool=docs.filter(d=>!excluded.includes(d.id)&&(d.type!==0||d.labels||!/(없습니다|없음|없다|없어요|미경험|미수행|미확인|못했|않았|하지 않|계획 중|예정|해보지|해 보지|not performed|no experience)/i.test(d.body))).map(d=>({...d,labels:d.labels||infer(d)}));
+ let search=makeIndex(pool),sims=req.map(r=>search(r.text+' '+r.title)),tot=search(job.title+' '+job.summary);
+ let ranked=pool.map((d,i)=>{
+ let matches=req.map((r,j)=>{
+  if(r.key)return d.labels.includes(r.key);
+  let terms=words(r.text).filter(w=>!generic.has(w)),seen=words(d.title+' '+d.body);
+  return terms.length>0&&terms.some(w=>seen.includes(w))&&sims[j][i]>.09
+ });
+ let score=matches.reduce((s,b,j)=>s+(b?1+1/(2+j)+sims[j][i]:0),0)+tot[i];
+ return {...d,matches,score};
+ }).filter(d=>d.matches.some(Boolean)).sort((a,b)=>b.score-a.score);
+ const firsts=types.map((_,t)=>ranked.find(d=>d.type===t));
+ const selected=firsts.slice();let covered=[];
+ req.forEach((r,j)=>{let item=ranked.find(d=>d.type===0&&d.matches[j]);if(item&&!selected.includes(item))selected.push(item);covered[j]=item||null});
+ const gaps=req.filter((r,j)=>!covered[j]);
+ const cards=selected.filter(Boolean).sort((a,b)=>a.type-b.type);
+ const main=cards.find(d=>!d.type);
+ let tasks=['회사 원문에서 자격 요건과 마감일 확인',...gaps.map(r=>r.key==='demo'?'고객 데모 평가에서 맡은 역할과 공개 가능한 자료 확인':r.title+' 관련 수행 기록 확인'),...(main?['이력서에 «'+main.title+'»에서 맡은 일과 결과 정리','직무 면접에서 근거와 한계를 1분 안에 설명']:['관련 직접 수행 사례를 자료함에 추가한 뒤 다시 분석']),...(firsts[1]?['학습 자료 복습 · '+firsts[1].title]:[]),...(firsts[3]?['증빙 확인 · '+firsts[3].title]:[])];
+ return {cards,req,covered,gaps,tasks,main,ranked}
+}
+
+function wafer(){
+ let grid='';for(let i=0;i<13;i++){let p=13+i*18;grid+='<path d="M0 '+p+'h242M'+p+' 0v242" opacity=".19"/>'}
+ return '<svg class="wafer" viewBox="0 0 280 220" fill="none" aria-hidden="true"><defs><clipPath id="cut"><circle cx="121" cy="121" r="94"/></clipPath></defs><g transform="translate(22 -5) rotate(-22 121 121)" stroke="#82cdb9"><circle cx="121" cy="121" r="106" stroke-dasharray="1 5"/><circle cx="121" cy="121" r="94" fill="#18534b"/><g clip-path="url(#cut)">'+grid+'<path d="M95 95h18v18H95z M149 59h18v18h-18z M59 149h18v18H59z" fill="#367867"/><path d="M41 95h18v18H41z M149 131h18v18h-18z M95 41h18v18H95z" fill="#97e7ba"/></g><path d="M121 15v20M121 207v20M15 121h20M207 121h20"/></g><path d="M5 149h35l23-38 23 64 24-90 24 64h23l23-26h90" stroke="#baf7cf" stroke-width="2.5"/><circle cx="180" cy="123" r="4" fill="#eeffd0"/></svg>'
+}
+
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));
+const icons=['M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z','M5 16V10a7 7 0 1 1 14 0v6l2 2H3z M10 21h4','M5 3h10l5 5v13H5z M14 3v6h6 M8 12h8 M8 16h6','M5 4h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2V6q0-2 2-2 M3 10h18 M7 2v5 M17 2v5 M8 15l2 2 5-4'];
+const roles=['식각','증착','기술지원'],due=[5,11,18],favor=['데이터 분석','문제 진단','장비 교정'],key='careerPilot-v4.0';
+let state={company:'',role:'',registered:[],done:[[],[],[]],memo:['','',''],drafts:{},answers:{},extra:[],added:[],major:'',caseMajor:'전기공학과 석사과정',saved:false},storage=true;
+try{Object.assign(state,JSON.parse(localStorage.getItem(key))||{})}catch{storage=false}
+let page=0,kind=0,current=0,own=false,custom=null,excluded=[],expanded=false,co=state.company,role=state.role;
+const pages=['내 포트폴리오','채용 알림','지원 서류','지원 달력'],ids=['portfolio','jobs','resume','calendar'];
+const docs=()=>own?state.extra:[...state.added,...baseDocs];
+const norm=s=>s.toLowerCase().normalize("NFKC").replace(/\s+/g,"");
+const records=()=>jobs.map((j,i)=>({...j,id:i})).filter(j=>(!co||co===j.source)&&(!role||norm(roles[j.id]+' '+j.title+' '+j.summary).includes(norm(role))));
+const deadline=i=>'D-'+Math.round((Date.UTC(2027,0,due[i])-Date.UTC(2026,11,29))/86400000);
+const tag=(t,c='')=>'<span class="tag '+c+'">'+esc(t)+'</span>';
+const button=(id,t,c='primary')=>'<button id="'+id+'" class="'+c+'">'+t+'</button>';
+const btn=(attr,t,c='secondary')=>'<button '+attr+' class="'+c+'">'+t+'</button>';
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{storage=false}}
+function render(){
+ $('nav').innerHTML=pages.map((p,i)=>(i===0?'<small>내 공간</small>':'')+button(ids[i],'<svg viewBox="0 0 24 24"><path d="'+icons[i]+'"/></svg>'+p,i===page?'on':'')).join('');
+ $('#crumb').textContent=pages[page];$('#local').innerHTML='<span class="dot"></span>'+(storage?'브라우저에만 저장':'임시 세션')+'　 /　'+(own?'내 자료':'반도체 공정 포트폴리오');
+ $('#own').textContent=own?'반도체 사례로 돌아가기':'내 자료로 시작';
+ $('main').innerHTML=[portfolioView,jobsView,resumeView,calendarView][page]();
+}
+function go(p){if(p===2){tab='resume';qi=0}page=p;render();window.scrollTo(0,0)}
+function portfolioView(){
+ const list=docs().filter(d=>d.type===kind);
+ return '<section class="hero"><div class="k">CAREERPILOT AI　 /　 '+(own?'MY WORKSPACE':'SEMICONDUCTOR')+'</div><h1>'+(own?'나의 경험을 등록해 보세요':'반도체 공정기술 취업 포트폴리오')+'</h1><p>'+(own?'본인이 직접 수행한 경험과 교육 이력을 구분해 입력하세요.':'직접 추가한 이력을 기업의 지원 자격과 자기소개서 문항에 맞춰 정리합니다.')+'</p><div class="row gap">'+button('nextJobs','채용 알림 보기　→','go')+button('add','＋ 자료 추가','secondary')+(own?button('custom','공고 직접 입력','secondary'):button('school','전공 수정','secondary'))+'</div>'+wafer()+'</section><div class="tabs">'+types.map((t,i)=>btn('data-type="'+i+'"',t,kind===i?'selected':'')).join('')+'</div><p class="hint">'+meanings[kind]+'</p><div class="grid">'+list.slice(0,expanded?list.length:4).map((d,i)=>'<article class="box card"><div class="k">'+['PROJECT','STUDY','REFERENCE','CERTIFICATE'][kind]+'　 /　'+String(i+1).padStart(2,'0')+'</div><h3>'+esc(d.title)+'</h3><p>'+esc(d.body)+'</p>'+(d.id.startsWith('m')?btn('data-del="'+esc(d.id)+'"','삭제','soft'):'')+'</article>').join('')+'</div>'+(!list.length?'<div class="box">등록한 자료가 없습니다. ‘자료 추가’로 시작하세요.</div>':'')+(list.length>4?button('more',expanded?'접기 ↑':'더 보기 ↓','more'):'');
+}
+const options=(list,v,all)=>'<option value="">'+all+'</option>'+list.map(x=>'<option '+(x===v?'selected':'')+'>'+x+'</option>').join('');
+function jobsView(){
+ return '<div class="heading"><div class="k">JOB ALERTS　 /　 2026.12</div><h1>12월 반도체 기업 채용 알림</h1><p>직무명을 검색하면 관련 채용 공고를 찾을 수 있습니다.</p></div><div class="box filters"><label>관심 기업<select id="company">'+options([...new Set(jobs.map(j=>j.source))],co,'모든 기업')+'</select></label><label>직무 검색<input id="role" type="search" placeholder="식각, 증착, 기술지원" value="'+esc(role)+'" autocomplete="off" maxlength="100" style="height:47px;margin-top:6px"></label>'+button('save','관심 조건 저장')+'</div><div id="list">'+postings()+'</div><p class="note">지원 자격·우대 사항·자기소개서 문항·마감일은 실습 예시입니다. ‘회사 지원’을 누르면 지원 서류 초안이 열립니다.</p>';
+}
+function postings(){
+ let matches=records(),saved=matches.length&&state.saved&&co===state.company&&role===state.role;
+ return '<div class="row spread" id="status"><h2>채용 공고</h2>'+(saved?button('registered','✓ 지원 달력에 자동 등록　→','soft'):'<small>실습 기준일　2026. 12. 29.</small>')+'</div>'+matches.map(j=>'<article class="box posting '+(state.registered.includes(j.id)?'match':'')+'"><div><b>'+j.source+'</b><small>'+j.date+' 게시</small></div><div><h3>'+j.title+'</h3><p>'+j.summary+'</p></div><div class="row">'+tag(deadline(j.id)) +button('apply'+j.id,'회사 지원')+'</div></article>').join('')+(matches.length?'':'<div class="box">현재 조건에 맞는 공고가 없습니다. 기업 또는 직무를 바꿔 보세요.</div>');
+}
+const gapTask=r=>({demo:'모의 평가를 설계하고 측정 결과를 발표해 보세요.',calibration:'표준 시료를 이용해 장비 교정 전후의 편차를 비교해 보세요.',writing:'측정값과 해석을 구분해 보고서를 작성해 보세요.'})[r.key]||'관련 실습을 진행하고 본인의 역할과 결과를 기록하세요.';
+function jobNow(){return own&&custom?custom:jobs[current]}
+let tab='resume',qi=0;
+const did=()=>JSON.stringify([own,current,excluded,own?state.extra:state.added,custom,own?state.major:state.caseMajor]);
+const questions=[
+ ['공정 데이터를 분석해 평가 방법을 개선한 경험을 작성해 주세요.','식각 중 발생한 문제의 원인을 찾고 해결한 과정을 작성해 주세요.'],
+ ['공정 조건별 측정값을 분석해 다음 평가 대상을 정한 경험을 작성해 주세요.','증착 조건을 조절하고 결과를 확인한 경험을 설명해 주세요.'],
+ ['장비 이상을 재현하고 원인을 좁힌 경험을 설명해 주세요.','고객의 기술 문제를 어떻게 해결했는지 작성해 주세요.']
+];
+function writeAnswer(d,q,skill,j){
+ if(!d)return '이 문항과 연결할 직접 수행 경험이 부족합니다. 프로젝트에 맡은 역할과 결과를 추가해 주세요.';
+ const text=d.body.trim(),has=w=>text.includes(w);
+ const stop=t=>/[.?!。]$/.test(t)?t:t+'.';
+ const body=stop(text);
+ if(skill==='analysis'&&/공정|개선|데이터/.test(q)&&d.labels.includes('etch')&&has('식각률')&&has('지점')&&has('표준화')&&has('레시피')&&has('위치별 편차')){
+  const [source,material,trials,locations]=[/(플라즈마 소스\s*[0-9]+종)/,/([a-zA-Z0-9₀-₉]+)\s*식각을/,/([0-9,]+회(?: 이상)?)/,/(웨이퍼\s*[0-9]+개 지점)/].map(e=>e.exec(text)?.[1]);
+  if(source&&material&&trials&&locations&&has('평가 절차'))return source+'의 '+material+' 식각 성능을 비교하려면 웨이퍼 안에서 위치에 따라 달라지는 식각률을 먼저 파악해야 했습니다. 저는 '+trials+' 평가하면서 '+locations+'의 식각률을 비교했습니다. 같은 레시피에서도 반복되는 위치별 편차를 기록하고, 소스마다 같은 기준으로 비교할 수 있도록 평가 절차를 표준화했습니다.';
+ }
+ if(skill==='trouble'&&has('홀을 막은')&&has('SEM')&&has('관통')){
+  const [observation,adjustment,result]=[/SEM으로 (홀을 막은 [^.,]+?) 확인/,/확인한 뒤 ([^.]+?조절했습니다)/,/([^.]+?식각으로 [^\n]+?관통했습니다)/].map(e=>e.exec(text)?.[1]?.trim());
+  if(observation&&adjustment&&result&&has('유리'))return '유리를 관통하는 식각 공정에서 홀을 막는 원인을 찾기 위해 주사전자현미경(SEM)으로 홀 내부를 관찰했습니다. '+observation+' 확인한 뒤 '+adjustment+'. 이후 '+result+'.';
+ }
+ const endings={analysis:'이 경험을 바탕으로 공정 조건과 측정 결과를 함께 검토해 다음 평가의 기준을 세우겠습니다.',trouble:'입사 후에도 이상이 나타난 조건과 관찰 결과를 토대로 원인 후보를 좁히고 조치 전후를 비교하겠습니다.',depo:'이 경험을 바탕으로 증착 조건의 변화가 막의 특성에 미치는 영향을 측정 결과로 설명하겠습니다.',customer:'고객에게 문제의 원인과 조치 결과를 측정 근거와 함께 전달하겠습니다.',etch:'식각 공정을 평가할 때도 조건별 차이를 기록하고 같은 기준으로 결과를 비교하겠습니다.'};
+ return body+' '+(endings[skill]||'이 경험을 '+j.source+'의 '+j.title+' 직무에 활용하겠습니다.');
+}
+function prepare(){
+ let j=jobNow(),school=own?state.major:state.caseMajor,major=custom?j.required:'전기, 전자',pref=custom?j.pref:favor[current];
+ let a=analyze(j,docs(),excluded),proj=(custom?analyze({...j,summary:[j.summary,pref,j.questions].filter(Boolean).join(', ')},docs(),excluded):a).ranked.filter(x=>x.type===0),ex=a.cards.filter(d=>!d.type),cert=a.cards.find(d=>d.type===3),study=a.cards.find(d=>d.type===1),ref=a.cards.find(d=>d.type===2);
+ const fields=(major||'').split(/[,·/]/).map(w=>w.trim()).filter(Boolean);
+ let ok=fields.some(w=>{const r=norm(w.replace(/(공학과|학과|전공)$/,''));return r&&norm(school).includes(r)});
+ let pk=classify(pref||'')[0],pdoc=pref?proj.find(x=>pk?x.labels.includes(pk):(x.title+x.body).includes(pref)):null;
+ if(custom&&pdoc&&!ex.some(x=>x.id===pdoc.id))ex.push(pdoc);
+ let draft=['지원 기업　'+j.source,'지원 직무　'+j.title,...(school?['전공　'+school]:[]),'','프로젝트 경험',...ex.map(d=>d.title+'\n'+d.body),...(ex.length?[]:['[직접 수행한 경험을 추가하세요]']),...(cert?['','교육 이력　'+cert.title]:[])].join('\n');
+ let prompt=custom?(j.questions||'').split(/\n/).map(t=>t.trim()).filter(Boolean).slice(0,6):questions[current];
+ if(!prompt.length)prompt=['지원 직무와 관련해 직접 맡은 역할과 결과를 설명해 주세요.'];
+ let qa=prompt.map((q,i)=>{
+  let key=/원인|문제.{0,8}해결|장비 이상/.test(q)?'trouble':/데이터|분석|측정값/.test(q)?'analysis':/고객/.test(q)?'customer':classify(q)[0];
+  if(!custom&&current===2&&i===1)key='customer';
+  const candidates=proj.filter(d=>!key||d.labels.includes(key));
+  if(custom&&key&&!candidates.length)candidates.push(...analyze({title:j.title,summary:names[key]},docs(),excluded).ranked.filter(d=>!d.type&&d.labels.includes(key)));
+  let sims=makeIndex(candidates)(q+' '+(names[key]||''));
+  const main=a.req[0]?.key;
+  let ranks=candidates.map((item,k)=>({item,score:sims[k]+(item.labels.includes(main)?1:0)+.4*item.score+(/조절/.test(q)&&/조절/.test(item.body)?1:0)})).sort((x,y)=>y.score-x.score);
+  const doc=ranks[0]?.item;
+  let answer=state.answers[did()+'#'+i]??writeAnswer(doc,q,key,j);
+  return {q,doc,answer,kind:names[key]||'직무 경험'}
+ });
+ return {a,qa,school,major,fields,ok,pref,pdoc,first:ex[0],draft:state.drafts[did()]??draft,study,ref,j}
+}
+function resumeView(){
+ const {j,a,qa,school,major,fields,ok,pref,pdoc,first,draft,study,ref}=prepare();
+ const show=tab==='essay';if(qi>=qa.length)qi=0;
+ const {q,doc,answer,kind}=qa[qi];
+ const selected=show?doc:first;
+ const skills=first?(a.req.filter((r,i)=>first.matches[i]).map(r=>r.title).join(' · ')||(pdoc?.id===first.id?pref:'관련 직무')):'';
+ const tabs='<div class="tabbar">'+button('resumeTab','이력서',show?'':'selected')+button('essayTab','자기소개서',show?'selected':'')+'</div>';
+ const essay='<div class="row qbar">'+qa.map((x,i)=>button('q'+i,'문항 '+(i+1),i===qi?'selected':'soft')).join('')+'<small>'+(custom?'직접 입력':'실습용 문항')+'</small></div><h3 id="prompt">'+esc(q)+'</h3><textarea id="essay" aria-label="자기소개서 답변" spellcheck="false">'+esc(answer)+'</textarea>';
+ const cv='<textarea spellcheck="false" id="draft" aria-label="이력서 초안">'+esc(draft)+'</textarea>';
+ const ctrls='<div class="row spread">'+(excluded.length?button('undo','교체 취소','secondary'):(selected?button('omit','다른 경험으로 교체','secondary'):''))+button('download','지원 서류 다운로드')+'</div><p class="note" id="message">두 초안을 직접 수정할 수 있습니다. 기업으로 전송되지 않습니다.</p>';
+ const reason=show?(doc?'<b>'+esc(kind)+'　/　'+esc(doc.title)+'</b><p>'+esc(doc.body)+'</p>':'직접 수행한 프로젝트를 추가하세요.'):(first?'<b>'+esc(first.title)+'</b><p>'+esc(skills)+' 역량을 보여 주는 프로젝트입니다.</p>':'직접 수행한 프로젝트를 추가하세요.');
+ return '<div class="titleline row spread"><div><div class="k">'+esc(j.source)+'　 /　 APPLICATION</div><h1>'+esc(j.title)+'</h1></div>'+button('toCal','지원 달력 보기　→','soft')+'</div><div class="cols"><section class="box screen">'+tabs+(show?essay:cv)+ctrls+'</section><section class="box panel"><div class="row spread"><h2>공고 요건 분석</h2>'+tag('경험 연결 '+a.covered.filter(Boolean).length+' / '+a.req.length)+'</div><div class="coldata gap">'+a.req.map((r,i)=>tag((a.covered[i]?'✓ ':'＋ ')+r.title,a.covered[i]?'':'warn')).join('')+'</div><h3>지원 자격과 우대 사항　<small>'+(custom?'직접 입력':'실습용 예시')+'</small></h3><p>필수　'+(major?esc(fields.join('·'))+' 전공　·　'+(ok?esc(school)+' 일치':'전공 확인 필요'):'전공 조건 미입력')+'<br>우대　'+(pref?esc(pref)+' 경험　·　'+(pdoc?'프로젝트 확인':'추가 확인 필요'):'우대 경험 미입력')+'</p><h3 class="mark">'+(show?'이 문항에 연결한 이력':'추천 이유')+'</h3><div class="matchline">'+reason+'</div>'+(!show?a.gaps.map(r=>'<div class="alert"><b>보완할 경험　'+esc(r.title)+'</b><p>'+gapTask(r)+'</p></div>').join(''):'')+'<details class="rule"><summary>면접 질문과 복습 자료</summary><p>'+esc(selected?.q||'직접 맡은 역할과 성과는 무엇인가요?')+'</p><p>'+[study,ref].filter(Boolean).map(x=>esc(x.title)).join(' · ')+'</p></details></section></div>';
+}
+function calendarView(){
+ const reg=state.registered;
+ let s='<div class="heading"><div class="k">MY CALENDAR　 /　 2027.01</div><h1>지원 달력</h1><p>관심 공고의 마감일과 준비 성과율을 확인하세요. 실습 기준일은 2026년 12월 29일입니다.</p></div>';
+ if(!reg.length)return s+'<div class="box">채용 알림에서 관심 조건을 저장하세요.　'+button('nextJobs','채용 알림 보기')+'</div>';
+ let i=reg.includes(current)?current:reg[0],j=jobs[i],completed=state.done[i].filter(Boolean).length;
+ let tasks=['지원 자격과 접수 마감일 확인','프로젝트 기록과 수료증 검토','이력서·자기소개서 초안 작성',i===2?'장비 교정 실습 기록 정리':'모의 평가 발표 연습','지원 서류 최종 검토'];
+ return s+'<div class="cols"><section class="box"><div class="row spread"><h2>2027년 1월</h2>'+tag('자동 등록')+'</div><div class="daygrid">'+[...'일월화수목금토'].map(c=>'<small>'+c+'</small>').join('')+'<i></i>'.repeat(5)+Array.from({length:31},(_,n)=>{let idx=reg.find(k=>due[k]===n+1);return idx==null?'<div>'+(n+1)+'</div>':'<div class="dueday '+(idx===i?'focused':'')+'">'+btn('data-date="'+idx+'"',(n+1)+'<span>'+roles[idx]+'</span>','')+'</div>'}).join('')+'</div><small>색이 표시된 날짜를 눌러 지원할 공고를 선택하세요.</small><p class="note">모든 마감일은 교육용 예시입니다.</p></section><section class="box"><div class="row spread"><h2>'+j.source+' · '+roles[i]+'</h2>'+tag(deadline(i),'warn')+'</div><p class="gap">지원 마감　2027. 01. '+('0'+due[i]).slice(-2)+'</p><div class="metrics"><b>성과율 '+(completed*20)+'%</b><span>'+completed+' / 5 완료</span></div><progress value="'+completed+'" max="5"></progress><div class="todo">'+tasks.map((t,k)=>'<label><input type="checkbox" data-index="'+i+'" data-task="'+k+'" '+(state.done[i][k]?'checked':'')+'>'+t+'</label>').join('')+'</div><textarea data-index="'+i+'" id="memo" aria-label="면접 메모" placeholder="지원 메모 · 자동 저장">'+esc(state.memo[i])+'</textarea></section></div>';
+}
+function dialog(title,content,action){
+ const m=$('#modal');m.innerHTML='<form><div class="row spread"><h2>'+title+'</h2><button type="button" id="close">닫기</button></div>'+content+'</form>';
+ $('#close').onclick=()=>m.close();$('form').onsubmit=e=>{e.preventDefault();let o=Object.fromEntries(new FormData(e.target));m.close();if(action)action(o)};m.showModal()
+}
+function addDoc(){
+ dialog('자료 추가','<label>유형<select name="type">'+types.map((t,i)=>'<option value="'+i+'" '+(kind===i?'selected':'')+'>'+t+'</option>').join('')+'</select></label><label>제목<input required name="title" maxlength="120"></label><label>본인의 역할과 결과 또는 학습 내용<textarea required maxlength="800" name="body"></textarea></label><p>개인정보·미공개 연구 내용을 제외하세요.</p><button class="primary">자료 저장</button>',o=>{kind=+o.type;(own?state.extra:state.added).unshift({...o,type:kind,id:'m'+Date.now()});expanded=true;excluded=[];save();go(0)})
+}
+function customForm(){
+ dialog('공고 직접 입력','<label>지원 기업<input name="source" required maxlength="80"></label><label>직무명<input name="title" required maxlength="80"></label><label>본인 전공<input name="major" maxlength="80" value="'+esc(state.major)+'"></label><label>지원 자격 · 전공명 / 쉼표로 구분<input name="required" maxlength="160"></label><label>우대 경험<input name="pref" maxlength="100"></label><label>자기소개서 문항 · 한 줄에 한 문항<textarea name="questions" maxlength="600"></textarea></label><label>요구 경험 · 쉼표로 구분<textarea required name="summary" maxlength="400"></textarea></label><button class="primary gap">초안 만들기</button>',o=>{custom=o;state.custom=o;state.major=o.major;excluded=[];save();go(2)})
+}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('button');if(!b)return;let id=b.id,d=b.dataset;
+ if(ids.includes(id))go(ids.indexOf(id));
+ if(d.type!=null){kind=+d.type;expanded=false;render()}
+ if(id==='more'){expanded=!expanded;render()}
+ if(id==='nextJobs')go(1);
+ if(id==='save'){state.company=co;state.role=role;state.saved=true;state.registered=records().map(j=>j.id);save();render()}
+ if(id==='registered'||id==='toCal')go(3);
+ if(/^apply[012]$/.test(id)){custom=null;current=+id.slice(-1);excluded=[];go(2)}
+ if(id==='school')dialog('전공 수정','<label>전공과 학위 과정<input name="major" maxlength="80" value="'+esc(state.caseMajor)+'" required></label><button class="primary gap">저장</button>',o=>{state.caseMajor=o.major;save();render()});
+ if(id==='omit'){let a=prepare(),first=tab==='essay'?a.qa[qi].doc:a.first;if(first)excluded.push(first.id);render()}
+ if(id==='undo'){excluded=[];render()}
+ if(id==='resumeTab'||id==='essayTab'){tab=id==='resumeTab'?'resume':'essay';render()}
+ if(/^q\d+$/.test(id)){qi=Number(id.slice(1));render()}
+ if(id==='download'){
+ const {j,draft,qa}=prepare();
+ const text=['[이력서]',draft,'','[자기소개서]',...qa.map((x,i)=>(i+1)+'. '+x.q+'\n'+x.answer)].join('\n\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',text],{type:'text/plain;charset=utf-8'}));a.download='CareerPilot_'+(custom?'custom':roles[current])+'_지원서류.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);$('#message').textContent='이력서와 자기소개서를 한 파일에 저장했습니다.'
+ }
+ if(d.date!=null){if(current!==+d.date){excluded=[];custom=null}current=+d.date;render()}
+ if(id==='own'){own=!own;kind=0;expanded=false;custom=own?(state.custom||null):null;excluded=[];go(0)}
+ if(id==='add')addDoc();
+ if(id==='custom'){customForm();if(state.custom)for(const [k,v] of Object.entries(state.custom)){const field=$('#modal form').elements.namedItem(k);if(field)field.value=v}}
+ if(d.del&&confirm('이 자료를 지울까요?')){let k=own?'extra':'added';state[k]=state[k].filter(x=>x.id!==d.del);state.drafts={};state.answers={};save();render()}
+ if(id==='quick')dialog('빠른 시작','<div class="guide"><p>최신 Chrome 또는 Edge에서 바로 사용할 수 있습니다. 별도 설치, 로그인, 유료 라이선스와 API 키가 필요 없습니다.</p><h3>영상과 같은 결과를 보려면</h3><p>아래에서 식각 이력을 추가하세요. 채용 알림에서 식각을 검색한 뒤 회사 지원을 누르면 이력서와 자기소개서 두 문항을 확인할 수 있습니다.</p><div class="row"><button id="importDemo" type="button" class="primary">시연용 식각 이력 추가</button>'+(location.protocol==='file:'?'':'<a href="./watch.html">시연 영상 보기</a>')+'</div><h3>나의 이력과 공고로 작성하려면</h3><p>내 자료로 시작 → 자료 추가에서 역할과 결과를 기록하세요. 공고 직접 입력에서 전공, 지원 자격, 우대 경험과 자기소개서 문항을 입력한 뒤 초안 만들기를 누르세요. 내용을 확인하고 지원 서류 다운로드로 저장하세요.</p><h3>준비 일정과 기록 관리</h3><p>채용 알림에서 관심 조건을 저장하면 지원 달력에 마감일이 등록됩니다. 완료한 항목을 체크하면 성과율이 바뀝니다.</p><p class="meta">채용 알림은 2026년 12월 기록입니다. 예시 공고의 자격, 문항, 마감일은 실습용입니다. 지원 서류는 자동 제출되지 않습니다.</p><p class="meta">개인정보와 비공개 자료는 입력하지 마세요. 자료는 현재 브라우저에 저장됩니다. 공용 기기에서는 분석 방법 및 데이터 관리 → 이 기기 기록 초기화를 누르세요.</p></div>');
+ if(id==='importDemo'){const title='SiO₂ 식각 균일도와 재현성 평가';const body='플라즈마 소스 3종으로 SiO₂ 식각을 100회 이상 평가했습니다. 웨이퍼 12개 지점의 식각률을 비교하고, 동일한 레시피에서 반복되는 위치별 편차를 기록해 소스별 평가 절차를 표준화했습니다.';if(!state.added.some(d=>d.title===title&&d.body===body))state.added.unshift({type:0,title,body,id:'m'+Date.now()});own=false;custom=null;kind=0;excluded=[];$('#modal').close();save();go(0)}
+ if(id==='help')dialog('분석 방법 및 데이터 관리','<p>발표 영상과 같은 이력으로 실습하려면 아래 버튼을 누르세요.</p><button id="importDemo" type="button" class="primary">시연용 식각 이력 추가</button><p>브라우저에서 한국어와 영어 예문으로 학습한 나이브 베이즈 분류기가 업무를 분류합니다. TF-IDF와 코사인 유사도를 활용해 관련 자료를 정렬하고, 문항의 주제에 따라 직접 수행한 프로젝트를 고릅니다. 이력서와 자기소개서 초안은 등록한 문장과 직무별 문장 틀을 조합합니다. 실제 기여와 지원 자격을 원문에서 확인하세요.</p><p>월별 알림은 2026년 12월 채용 게시판 기록으로 재현합니다. 지원 자격과 우대 사항, 자기소개서 문항 및 마감일은 실습용입니다. 이 파일은 외부로 데이터를 보내지 않으며 기기별로 자료와 수정 내용을 저장합니다.</p><button class="secondary">이 기기 기록 초기화</button>',()=>{if(confirm('추가한 모든 자료, 초안, 메모와 일정을 지울까요?')){try{localStorage.removeItem(key)}catch{}location.reload()}})
+});
+document.addEventListener('change',e=>{let t=e.target,d=t.dataset;
+ if(t.id==='company'){co=$('#company').value;role=$('#role').value;$('#list').innerHTML=postings()}
+ if(d.task!=null){state.done[+d.index][+d.task]=t.checked;save();render()}
+});
+document.addEventListener('input',e=>{let t=e.target;if(t.id==='role'){role=t.value;$('#list').innerHTML=postings()}if(t.id==='essay'){state.answers[did()+'#'+qi]=t.value;save()}if(t.id==='draft'){state.drafts[did()]=t.value;save()}if(t.id==='memo'){state.memo[+t.dataset.index]=t.value;save()}});
+render()
+</script></body></html>
