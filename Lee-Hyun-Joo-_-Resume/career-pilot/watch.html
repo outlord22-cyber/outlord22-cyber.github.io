@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>CareerPilot AI · 작동 시연</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f1;color:#122f2c;font:16px/1.5 system-ui,"Malgun Gothic",sans-serif;word-break:keep-all}main{width:min(1110px,93vw);margin:auto;padding:24px 0 46px}header,section,nav{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}header{border-bottom:1px solid #c1d0c8;padding-bottom:15px}b{font-size:1.2rem}a{color:#006551;font-weight:650;text-underline-offset:4px}h1{font-size:clamp(1.37rem,3.7vw,2rem);margin:0;letter-spacing:-.04em}section{margin:22px 0 14px}small{font-size:.9rem;color:#41635a}.player{position:relative;aspect-ratio:16/9;background:#102f2c;border-radius:12px;overflow:hidden}video{width:100%;height:100%;display:block}#panel{position:absolute;inset:0;display:grid;place-content:center;gap:16px;text-align:center;padding:24px;color:#ecfff6;background:#102f2c}#panel[hidden]{display:none}progress{margin:auto;accent-color:#73dcbc}nav{justify-content:flex-start;margin-top:18px;gap:8px}button{cursor:pointer;padding:9px 13px;color:#143934;border:1px solid #bfd1c8;background:white;border-radius:7px;font:inherit;font-size:.93rem}button:hover,button:focus-visible{background:#d4f5e3}button:disabled{opacity:.6}button span{font-variant-numeric:tabular-nums;color:#08735a;margin-right:.5em;font-weight:650}#download{margin-left:auto;font-size:.95rem;padding:8px}a.run{color:#a4e9c9;background:#102f2c;text-decoration:none;padding:11px 19px;border-radius:7px}a.run:hover{background:#1e5048}
+@media(max-width:650px){main{padding-top:14px}nav{display:grid;grid-template-columns:1fr 1fr}button{text-align:left}#download{margin:0}}
+</style></head><body><main>
+<header><b>CareerPilot AI</b><a href="./" class="run">에이전트 실행 ↗</a></header>
+<section><h1>내 이력으로 쓰는 기업별 지원 서류</h1><small>작동 시연　3분 50초 · 한국어 자막 · 무음</small></section>
+<div class="player"><video controls muted playsinline autoplay aria-label="CareerPilot AI 실행 과정과 지원 서류 작성 결과"></video>
+<div id="panel" role="status"><div id="message">시연 영상을 불러오고 있습니다.</div><progress max="6" value="0"></progress><button id="retry" hidden>다시 불러오기</button></div></div>
+<nav aria-label="원하는 장면으로 이동"><button disabled data-t="0"><span>00:00</span>처음부터</button><button disabled data-t="15"><span>00:15</span>이력 등록</button><button disabled data-t="68"><span>01:08</span>회사 지원</button><button disabled data-t="97"><span>01:37</span>자기소개서</button><button disabled data-t="170.4"><span>02:50</span>내 자료로 시작</button>
+<a hidden id="download" download="CareerPilot_AI_작동시연.mp4">MP4 저장 ↓</a></nav>
+</main><script>
+const q=s=>document.querySelector(s),v=q('video'),bar=q('progress'),download=q('#download'),retry=q('#retry');
+retry.onclick=()=>location.reload();
+function fail(msg){q('#message').textContent=msg;q('#panel').hidden=false;bar.hidden=true;retry.hidden=false}
+v.onerror=()=>fail('브라우저에서 재생할 수 없습니다. 아래 MP4 저장을 눌러 영상을 열어 주세요.');
+(async()=>{
+ try{
+ const parts=await Promise.all(Array.from({length:6},async(_,i)=>{
+ const response=await fetch('./media/careerpilot-0'+(i+1)+'.bin');
+ if(!response.ok)throw Error('load');
+ const bytes=await response.arrayBuffer();
+ if(bytes.byteLength!==(i===5?505844:3000000))throw Error('size');
+ bar.value++;return bytes;
+ }));
+ const blob=new Blob(parts,{type:'video/mp4'});
+ const src=URL.createObjectURL(blob);download.href=src;download.hidden=false;
+ v.onloadedmetadata=()=>{q('#panel').hidden=true;document.querySelectorAll('[data-t]').forEach(b=>{b.disabled=false;b.onclick=()=>{v.currentTime=+b.dataset.t;v.play().catch(()=>{})}})};
+ v.src=src;v.play().catch(()=>{});
+ }catch(e){fail('영상 파일을 불러오지 못했습니다. 네트워크 연결을 확인하고 다시 시도해 주세요.')}
+})();
+</script></body></html>
